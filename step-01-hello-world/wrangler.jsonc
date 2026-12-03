@@ -1,0 +1,20 @@
+{
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "compatibility_flags": [],
+  "migrations": [
+    {
+      "new_sqlite_classes": ["McpHandler"],
+      "tag": "v1"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "class_name": "McpHandler",
+        "name": "MCP_HANDLER"
+      }
+    ]
+  }
+}

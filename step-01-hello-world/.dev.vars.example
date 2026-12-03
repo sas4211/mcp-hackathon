@@ -1,0 +1,5 @@
+# Example environment variables for local development
+# Copy this to .dev.vars and fill in your values
+# NEVER commit .dev.vars with real secrets
+
+# No secrets needed for this step
